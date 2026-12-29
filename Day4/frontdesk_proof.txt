@@ -1,0 +1,24 @@
+
+
+Name          : FRONTDESK_BILLS
+DriverName    : Microsoft Print To PDF
+PortName      : PORTPROMPT:
+PrinterStatus : Normal
+
+
+
+
+
+Name           
+----           
+FRONTDESK_BILLS
+
+
+
+
+Status Class  FriendlyName InstanceId                                   
+------ -----  ------------ ----------                                   
+OK     Camera FHD Camera   USB\VID_3277&PID_00BC&MI_00\6&2E725145&0&0000
+
+
+
