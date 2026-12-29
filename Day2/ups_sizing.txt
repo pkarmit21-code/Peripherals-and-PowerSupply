@@ -1,0 +1,11 @@
+UPS sizing - Dr. Patel's Dental Clinic reception (fictional)
+Laptop charger (own label): 100 W
+Monitor, Dell E2222H (online specification): 19 W
+Router, TP-Link Archer C6 (online, 12 V x 1 A): 12 W
+Total: 131 W
+VA = 131 / 0.6 = 218.3 VA
+With 25% headroom: 272.9 VA
+Recommended UPS: 600 VA
+Sources:
+https://global.channelonline.com/zee/storesite/Products/overview/M022989693
+https://community.tp-link.com/en/home/forum/topic/200796

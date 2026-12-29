@@ -1,0 +1,13 @@
+Dr. Patel's Dental Clinic, Satellite, Ahmedabad (fictional)
+Laptop Power Profile
+
+Charger label
+Input: 100-240 V, 2.0 A, 50-60 Hz
+Output options: 5 V / 9 V / 12 V / 15 V at 3 A, 20 V at 5 A
+Output used for calculation: 20 V, 5 A
+Watts = 20 x 5 = 100 W
+
+Battery (powercfg battery report)
+Design capacity: 52,829 mWh
+Full charge capacity: 42,942 mWh
+Wear % = (52,829 - 42,942) / 52,829 x 100 = 18.72%
