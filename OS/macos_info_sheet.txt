@@ -1,0 +1,6 @@
+macOS Information Sheet (no Mac available)
+sw_vers: shows macOS product name, version and build - documented, not tested
+SPSoftwareDataType: shows system version, kernel version, boot volume and uptime - documented, not tested
+SPHardwareDataType: shows model, chip or processor, cores and memory - documented, not tested
+Serial number: REDACTED - documented, not tested
+Username: REDACTED - documented, not tested

@@ -1,0 +1,15 @@
+BEFORE
+Culture: en-IN
+Screen off on AC (seconds): 180
+Sleep on AC (seconds): 180
+
+AFTER
+Culture: en-IN
+Screen off on AC (seconds): 600
+Sleep on AC (seconds): 1800
+
+RESTORED
+Culture: en-IN
+Screen off on AC (seconds): 180
+Sleep on AC (seconds): 180
+
