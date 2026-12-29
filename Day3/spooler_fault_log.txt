@@ -1,0 +1,53 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261229072829
+Username: KARMIT\pkarm
+RunAs User: KARMIT\pkarm
+Configuration Name: 
+Machine: KARMIT (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe
+Process ID: 29368
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\Users\pkarm\Documents\Pehriperals\Day3\spooler_fault_log.txt
+PS C:\Users\pkarm\Documents\Pehriperals\Day3> Get-Service Spooler
+
+Status   Name               DisplayName
+------   ----               -----------
+Running  Spooler            Print Spooler
+
+
+PS C:\Users\pkarm\Documents\Pehriperals\Day3> Stop-Service Spooler -Force
+PS C:\Users\pkarm\Documents\Pehriperals\Day3> Get-Service Spooler
+
+Status   Name               DisplayName
+------   ----               -----------
+Stopped  Spooler            Print Spooler
+
+
+PS C:\Users\pkarm\Documents\Pehriperals\Day3> notepad fee_receipt_001.txt
+PS C:\Users\pkarm\Documents\Pehriperals\Day3> Write-Host "Fault: with Spooler stopped, Notepad listed no printers and asked to install one."
+Fault: with Spooler stopped, Notepad listed no printers and asked to install one.
+PS C:\Users\pkarm\Documents\Pehriperals\Day3> Start-Service Spooler
+PS C:\Users\pkarm\Documents\Pehriperals\Day3> Get-Service Spooler
+
+Status   Name               DisplayName
+------   ----               -----------
+Running  Spooler            Print Spooler
+
+
+PS C:\Users\pkarm\Documents\Pehriperals\Day3> notepad fee_receipt_001.txt
+PS C:\Users\pkarm\Documents\Pehriperals\Day3> Write-Host "Result: printed successfully after Start-Service Spooler."
+Result: printed successfully after Start-Service Spooler.
+PS C:\Users\pkarm\Documents\Pehriperals\Day3> Stop-Transcript
+**********************
+Windows PowerShell transcript end
+End time: 20261229073228
+**********************

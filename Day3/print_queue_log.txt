@@ -1,0 +1,45 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261229074703
+Username: KARMIT\pkarm
+RunAs User: KARMIT\pkarm
+Configuration Name: 
+Machine: KARMIT (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe
+Process ID: 29368
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\Users\pkarm\Documents\Pehriperals\Day3\print_queue_log.txt
+PS C:\Users\pkarm\Documents\Pehriperals\Day3> Write-Host "Issue: Microsoft Print to PDF was paused, but no jobs appeared in the queue. Three waiting jobs could not be shown."
+Issue: Microsoft Print to PDF was paused, but no jobs appeared in the queue. Three waiting jobs could not be shown.
+PS C:\Users\pkarm\Documents\Pehriperals\Day3> Get-Printer -Name "Microsoft Print to PDF" | Format-List Name,PrinterStatus,JobCount,PortName | Out-Host
+
+
+Name          : Microsoft Print to PDF
+PrinterStatus : Paused
+JobCount      : 0
+PortName      : PORTPROMPT:
+
+
+
+PS C:\Users\pkarm\Documents\Pehriperals\Day3> Get-CimInstance Win32_Printer -Filter "Name='Microsoft Print to PDF'" | Format-List Direct,Queued,KeepPrintedJobs | Out-Host
+
+
+Direct          : False
+Queued          : False
+KeepPrintedJobs : False
+
+
+
+PS C:\Users\pkarm\Documents\Pehriperals\Day3> Stop-Transcript
+**********************
+Windows PowerShell transcript end
+End time: 20261229074704
+**********************
